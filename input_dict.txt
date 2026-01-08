@@ -1,0 +1,7 @@
+
+rose: red
+daisy: white, yellow
+sunflower: yellow
+lily: white
+lavender: purple
+lotus: pink, white

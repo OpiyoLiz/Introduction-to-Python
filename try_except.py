@@ -1,0 +1,13 @@
+
+
+try:
+    file = open('data.txt','r')
+    content =  file.read
+    print(content)
+    file.close()
+
+except FileNotFoundError:
+
+ print('Error: requested file does not exist')
+
+
